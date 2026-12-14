@@ -1,0 +1,6 @@
+{
+  "name": "PALMMY fashion shop",
+  "description": "ร้านเสื้อผ้าออนไลน์แนวหวานประดับลูกไม้ คัดสรรงานตัดเย็บประณีตจาก PALMMY fashion shop",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
